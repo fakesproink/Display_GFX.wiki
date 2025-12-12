@@ -1,2 +1,7 @@
-* [Home](Home)
-* [Installation guide](Installation)
+- [Home](Home)
+- [Installation guide](Installation)
+- Blocks:
+    - [Clear](Clear)
+    - [Print](Print)
+    - [PrintGFX](PrintGFX)
+    - [Number to string](Number to string)
