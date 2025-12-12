@@ -4,4 +4,4 @@
     - [Clear](Clear)
     - [Print](Print)
     - [PrintGFX](PrintGFX)
-    - [Numbertostring](Number to string)
+    - [Number to string](Numbertostring)
