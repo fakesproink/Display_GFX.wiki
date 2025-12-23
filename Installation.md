@@ -1,6 +1,6 @@
 What program are you using?
-* [KB-IDE](#)
-* [KidBright](#)
+* [KB-IDE](#KB-IDE)
+* [KidBright](#KidBright)
 
 ## KB-IDE
 To install this plugin, clone the source code first.
