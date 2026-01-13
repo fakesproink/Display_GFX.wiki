@@ -21,4 +21,4 @@ In KB-IDE, open up the "Board Manager" and select "KidBright (Original)". The pl
 <img width="1280" height="570" alt="image" src="https://github.com/user-attachments/assets/6fab639a-3e39-48b8-9fb3-71f9c1473707" />
 
 ## KidBright
-Lorem ipsum dolor sit amet
+On **KidBright IDE**, you can simply go to Plugins -> Install Plugins then select the .zip file of the source code.
